@@ -1,6 +1,6 @@
 export const PROFILE = {
-  name: 'Alex Rivera',
-  initials: 'AR',
+  name: 'Lin Kai-Er',
+  initials: 'LKE',
   role: 'Design Engineer & Full-Stack Developer',
   location: 'San Francisco, CA',
   availability: 'Available for select projects',
