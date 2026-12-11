@@ -2,9 +2,9 @@ export const PROFILE = {
   name: 'Lin Kai-Er',
   initials: 'LKE',
   role: 'Design Engineer & Full-Stack Developer',
-  location: 'San Francisco, CA',
+  location: 'Yongkang, Tainan',
   availability: 'Available for select projects',
-  email: 'alex@rivera.dev',
+  email: 'rdsclanpros@gmail.com',
   headline: 'Crafting fast, tactile web products with engineering rigor.',
   subheadline:
     'I bridge product design and full-stack architecture—building accessible interfaces, resilient APIs, and design systems that feel effortless to use.',
